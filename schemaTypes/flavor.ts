@@ -18,6 +18,12 @@ export const flavorType = defineType({
         hotspot: true,
       },
     }),
+    defineField({
+      name: 'additionalPrice',
+      title: 'Additional Price',
+      type: 'number',
+      initialValue: 0,
+    }),
   ],
   preview: {
     select: {
